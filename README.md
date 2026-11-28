@@ -2,7 +2,7 @@
 
 I am a **Team Leader and Lead Software Developer** based in Sana'a, Yemen, with a strong background in Full-Stack Web Development, Mobile Applications, and Smart POS Hardware/Firmware Engineering. 
 
-Holding a Bachelor's degree in Information Technology (graduating with a 96.71% average), I bridge the gap between low-level Android OS systems and scalable enterprise web architectures. Notably, I became the **first woman in Yemen to specialize in Sunmi POS hardware maintenance and software application development**, leading technical teams and mentoring developers along the way.
+Holding a Bachelor's degree in Information Technology , I bridge the gap between low-level Android OS systems and scalable enterprise web architectures. Notably, I became the **first woman in Yemen to specialize in Sunmi POS hardware maintenance and software application development**, leading technical teams and mentoring developers along the way.
 
 ---
 
